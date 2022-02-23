@@ -1,5 +1,5 @@
-### Hysky offers several APIs.
-### Hysky uses a custom fork of maroapi for auctions https://github.com/LifeIsAParadox/MaroAPI 
+Hysky offers several APIs. \
+Hysky uses a custom fork of maroapi for auctions https://github.com/LifeIsAParadox/MaroAPI 
 * https://hysky.de/api/auctions `displays the raw file from maroapi db` 
 * https://hysky.de/api/auctions/average `shows the average price of an item in the auctions house` 
 * https://hysky.de/api/auctions/lowestbins `shows the lowest bin of an item in the auctions house` 
