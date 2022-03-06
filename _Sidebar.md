@@ -5,4 +5,4 @@
 * [Installation](./installation)
    * [Fabric](installation%3A-fabric)
    * [Skyblocker](installation%3A-skyblocker)
-   * [Skyblocker](installation%3A-modpack)
+   * [Modpack](installation%3A-modpack)
