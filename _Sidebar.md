@@ -1,4 +1,4 @@
-<img height="25" src="https://hypixel.net/attachments/skyblocker-png.2715347" />
+<img height="50" src="https://hypixel.net/attachments/skyblocker-png.2715347" />
 
 * [Home](./Home)
 * [Api](./hysky.de-API)
