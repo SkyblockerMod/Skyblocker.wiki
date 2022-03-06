@@ -1,4 +1,4 @@
-[[[https://hysky.de/skyblocker.png|alt="Skyblocker Logo"|height=75px]]](https://hysky.de)
+[[[https://hysky.de/skyblocker.png|alt="Skyblocker Logo"|height=80px]]](https://hysky.de)
 
 * [Home](./Home)
 * [Api](./hysky.de-API)
