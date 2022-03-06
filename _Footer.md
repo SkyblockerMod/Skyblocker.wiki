@@ -1,1 +1,1 @@
-[Installation](./installation)
+[[Installation](./installation)]
