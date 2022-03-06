@@ -1,4 +1,4 @@
-# My menu
+<img height="150" src="https://hypixel.net/attachments/skyblocker-png.2715347" />
 * [Home](./Home)
 * [Api](./hysky.de-API)
 * [Installation](./installation)
