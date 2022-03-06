@@ -1,1 +1,1 @@
-Welcome to the Skyblocker wiki!
+Hypixel Skyblock Mod for Minecraft 1.17.x + 1.18.x
