@@ -1,7 +1,7 @@
 [[[https://hysky.de/skyblocker.png|alt="Skyblocker Logo"|height=90px]]](https://hysky.de)
 
 ### General
-* [Api (hysky.de)](./hysky.de-API)
+* [Api (hysky.de)](https://hysky.de/api-doc)
 * [Installation](./installation)
    * [Fabric](installation%3A-fabric)
    * [Skyblocker](installation%3A-skyblocker)
