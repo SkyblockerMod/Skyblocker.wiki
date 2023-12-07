@@ -8,4 +8,5 @@
    * [Modpack](installation%3A-modpack)
 
 ### Contribute
+* [Contribute](./contribute)
 * [Translate](./translate)
