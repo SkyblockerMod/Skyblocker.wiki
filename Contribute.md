@@ -6,7 +6,11 @@ For code style, try to follow the [Fabric Development Guidelines](https://github
 
 ## Documentation
 
-We require Javadocs and comments for your classes and methods, except for getters/settings, boilerplate, or other simple methods. For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
+We require Javadocs and comments for your classes and methods, except for getters/settings, boilerplate, or other simple methods. Also, try to include implementation details and document legal and illegal values for parameters and return values (nullability annotations, for instance). For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
+
+### Annotations
+
+Appropriate annotations are also welcome, such as `@org.jetbrains.annotations.Nullable`, `@Language("RegExp")`, or `@Translatable`.
 
 ## Mixin
 
