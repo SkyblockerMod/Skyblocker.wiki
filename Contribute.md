@@ -1,10 +1,12 @@
-We welcome contributions from anyone for any feature related to Hypixel Skyblock.  
+We welcome contributions from anyone for any feature related to Hypixel Skyblock. Please feel free to ask any question you may have.  
 
 ## Code Style  
 
-For code style, try to follow the [Fabric Development Guidelines](https://github.com/FabricMC/fabric/blob/1.20.4/CONTRIBUTING.md).  
+For code style, try to follow the [Fabric Development Guidelines](https://github.com/FabricMC/fabric/blob/1.20.4/CONTRIBUTING.md). We will enforce `TitleCase` for classes, `SCREAMING_SNAKE_CASE` for static final fields except for specific exceptions, and `camelCase` for methods and all other fields.
 
-Documenting your code with Javadocs or comments is strongly encouraged.  
+## Documentation
+
+We require Javadocs and comments for your classes and methods, except for getters/settings, boilerplate, or other simple methods. For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
 
 ## Mixin
 
@@ -12,15 +14,15 @@ Prefer fabric events over any mixins. Prefer [mixin extras](https://github.com/L
 
 ## Config
 
-Remember to add configuration to your feature! Since Skyblocker 1.15, we use [YACL](https://github.com/isXander/YetAnotherConfigLib) as your config library. You need to add config fields to `SkyblockerConfig` and add an entry to the respective category, such as `DungeonsCategory`. You will also need to add the English localization to `en_us.json`. Additionally, we try to keep these three files (config class, category class, and English localization file) in the same order to minimize confusion.
+Remember to add configuration to your feature! Since Skyblocker 1.15, we use [YACL](https://github.com/isXander/YetAnotherConfigLib) as your config library. You need to add config fields to `SkyblockerConfig` and add an entry to the respective category, such as `DungeonsCategory`. You will also need to add the English localization to `en_us.json`. Additionally, we try to keep the config and category files (config class, category class) in the same order to minimize confusion. The English localisation file (at least the config section) is sorted alphabetically.
 
 ## Testing
 
-We encourage testing your features thoroughly before submitting a PR. Screenshots or showcases would additionally accelerate the review process of your PR. Please note clearly in the PR if it has not been tested.  
+Please test your features thoroughly before submitting a PR. Screenshots or showcases would additionally accelerate the review process of your PR and are **strongly suggested**. Please note clearly in the PR if it has not been tested.  
 
 Unit tests are also strongly encouraged. Note that you can create unit tests for methods containing Minecraft classes. See [ItemUtilsTest](https://github.com/SkyblockerMod/Skyblocker/blob/master/src/test/java/de/hysky/skyblocker/utils/ItemUtilsTest.java) for an example.
 
 ---
 
-Thank you for contributing to Skyblocker and have fun!
+Thank you for contributing to Skyblocker and hope you have fun!
 
