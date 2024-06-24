@@ -4,6 +4,13 @@ We welcome contributions from anyone for any feature related to Hypixel Skyblock
 
 For code style, try to follow the [Fabric Development Guidelines](https://github.com/FabricMC/fabric/blob/1.20.4/CONTRIBUTING.md). We will enforce `TitleCase` for classes, `SCREAMING_SNAKE_CASE` for static final fields except for specific exceptions, and `camelCase` for methods and all other fields.
 
+### Code Cleanup
+
+Please run a code and import cleanup before submitting a pr. On intellij, code cleanup is `Command/Control + Option + L` and import cleanup is `Control + Option + O`.
+
+You can configure code cleanup in `Settings -> Editor -> Code Style -> Java`. To prevent your lines from being wrapped, change `Wrapping and Braces -> Hard wrap at` to `1000`. To keep empty methods in one line, you can also turn on `Wrapping and Braces -> Keep when reformatting -> Simple blocks in one line`, `Simple methods in one line`, `Simple lambdas in one line`, and `Simple classes in one line`.
+
+
 ## Documentation
 
 We require Javadocs and comments for your classes and methods, except for getters/settings, boilerplate, or other simple methods. Also, try to include implementation details and document legal and illegal values for parameters and return values (nullability annotations, for instance). For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
@@ -11,6 +18,7 @@ We require Javadocs and comments for your classes and methods, except for getter
 ### Annotations
 
 Appropriate annotations are also welcome, such as `@org.jetbrains.annotations.Nullable`, `@Language("RegExp")`, or `@Translatable`.
+
 
 ## Mixin
 
