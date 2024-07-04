@@ -9,7 +9,7 @@ For code style, try to follow the [Fabric Development Guidelines](https://github
 Please run a code and import cleanup before submitting a pr. On intellij, code cleanup is `Command/Control + Option + L` and import cleanup is `Control + Option + O`.
 
 > [!Note]
-> Until a decision is reached on an editor config, please keep existing files that use spaces in spaces and files that use tabs in tabs.
+> Until a decision is reached on an editor config, please keep existing files that use spaces in spaces and files that use tabs in tabs. You can convert between spaces and tabs after code cleanup via `Edit -> Convert Indents`.
 
 You can configure code cleanup in `Settings -> Editor -> Code Style -> Java`. To prevent your lines from being wrapped, change `Wrapping and Braces -> Hard wrap at` to `1000`. To keep empty methods in one line, you can also turn on `Wrapping and Braces -> Keep when reformatting -> Simple blocks in one line`, `Simple methods in one line`, `Simple lambdas in one line`, and `Simple classes in one line`.
 
