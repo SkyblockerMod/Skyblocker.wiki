@@ -2,7 +2,6 @@
 Hypixel Skyblock Mod for Minecraft 1.21.4
 
 ### General
-* [Api (hysky.de)](https://hysky.de/api-doc)
 * [Installation](./installation)
    * [Fabric](installation%3A-fabric)
    * [Skyblocker](installation%3A-skyblocker)
