@@ -1,5 +1,5 @@
 [[[https://hysky.de/skyblocker.png|alt="Skyblocker Logo"|height=90px]]](https://hysky.de) \
-Hypixel Skyblock Mod for Minecraft 1.21.4
+Hypixel SkyBlock Mod for Minecraft 1.21.8
 
 ### General
 * [Installation](./installation)
