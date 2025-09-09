@@ -1,8 +1,9 @@
 ### Requirements
 
-**Fabric Loader** 0.13.11 or higher: https://fabricmc.net/use/ \
-**Fabric API**: https://modrinth.com/mod/fabric-api/versions \
-(optional) **modmenu**: https://modrinth.com/mod/modmenu
+**Fabric Loader** 0.17.2 or higher: https://fabricmc.net/use/ <br>
+**Fabric API**: https://modrinth.com/mod/fabric-api/versions <br>
+**Fabric Language Kotlin**: https://modrinth.com/mod/fabric-language-kotlin/versions <br>
+(optional) **modmenu**: https://modrinth.com/mod/modmenu <br>
 
 ### Install
 How to install [Fabric](installation%3A-fabric) \
