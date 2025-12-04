@@ -6,6 +6,6 @@
    * [Skyblocker](installation%3A-skyblocker)
    * [Modpack](installation%3A-modpack)
 
-### Contribute
+### Contributing
 * [Contribute](./contribute)
 * [Translate](./translate)
