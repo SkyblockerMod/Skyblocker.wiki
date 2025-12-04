@@ -6,12 +6,12 @@ For code style, try to follow the [Fabric Development Guidelines](https://github
 
 ### Code Cleanup
 
-Please run Code Cleanup and Import Optimization before submitting a PR.<br>
+Please run Code Cleanup and Import Optimization before submitting a PR. <br>
 By default, on IntelliJ:
 - Code Cleanup is `Command + Option + L` (Mac) or `Control + Alt + L` (Windows/Linux)
 - Optimize Import is `Control + Option + O` (Mac) or `Control + Alt + O` (Windows/Linux)
 
-### Spotless / CheckStyle
+### Spotless
 
 We use Spotless to enforce certain code styling. If your build fails, you can have it automatically fix your code by running `spotlessApply` through Gradle.
 
@@ -30,11 +30,19 @@ Prefer fabric events over any mixins. Prefer [mixin extras](https://github.com/L
 
 ## Config
 
-Remember to add configuration to your feature! Since Skyblocker 1.15, we use [YACL](https://github.com/isXander/YetAnotherConfigLib) as your config library. You need to add config fields to `SkyblockerConfig` and add an entry to the respective category, such as `DungeonsCategory`. You will also need to add the English localization to `en_us.json`. Additionally, we try to keep the config and category files (config class, category class) in the same order to minimize confusion. The English localisation file (at least the config section) is sorted alphabetically.
+Remember to add configuration to your feature! <br><br>
+How do I add a config option?
+* You need to add a field to the best-fitting config, like `DungeonsConfig` for a Dungeons feature.
+* Then, add an entry to the respective category, `DungeonsCategory`. 
+* You will also need to add the English localization to `en_us.json`.
+  * New entries should be placed in alphabetical order based on the translation key. [Spotless](#spotless) can re-order it for you!
+* Try to keep the config and category files (config class, category class) in the same order to minimize confusion.
 
 ## Testing
 
-Please test your features thoroughly before submitting a PR. Screenshots or showcases would additionally accelerate the review process of your PR and are **strongly suggested**. Please note clearly in the PR if it has not been tested.  
+Please test your features thoroughly before submitting a PR! <br>
+Screenshots or showcases would also accelerate the review process of your PR and are **strongly suggested**. <br>
+Please note clearly in the PR if it has not been tested.  
 
 Unit tests are also strongly encouraged. Note that you can create unit tests for methods containing Minecraft classes. See [ItemUtilsTest](https://github.com/SkyblockerMod/Skyblocker/blob/master/src/test/java/de/hysky/skyblocker/utils/ItemUtilsTest.java) for an example.
 
