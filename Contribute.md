@@ -1,4 +1,4 @@
-We welcome contributions from anyone for any feature related to Hypixel Skyblock. Please feel free to ask any question you may have.  
+We welcome contributions from anyone for any feature related to Hypixel Skyblock. Please feel free to ask any questions you may have.  
 
 ## Code Style  
 
@@ -6,17 +6,18 @@ For code style, try to follow the [Fabric Development Guidelines](https://github
 
 ### Code Cleanup
 
-Please run a code and import cleanup before submitting a pr. On intellij, code cleanup is `Command/Control + Option + L` and import cleanup is `Control + Option + O`.
+Please run Code Cleanup and Import Optimization before submitting a PR.<br>
+By default, on IntelliJ:
+- Code Cleanup is `Command + Option + L` (Mac) or `Control + Alt + L` (Windows/Linux)
+- Optimize Import is `Control + Option + O` (Mac) or `Control + Alt + O` (Windows/Linux)
 
-> [!Note]
-> Until a decision is reached on an editor config, please keep existing files that use spaces in spaces and files that use tabs in tabs. You can convert between spaces and tabs after code cleanup via `Edit -> Convert Indents`.
+### Spotless / CheckStyle
 
-You can configure code cleanup in `Settings -> Editor -> Code Style -> Java`. To prevent your lines from being wrapped, change `Wrapping and Braces -> Hard wrap at` to `1000`. To keep empty methods in one line, you can also turn on `Wrapping and Braces -> Keep when reformatting -> Simple blocks in one line`, `Simple methods in one line`, `Simple lambdas in one line`, and `Simple classes in one line`.
-
+We use Spotless to enforce certain code styling. If your build fails, you can have it automatically fix your code by running `spotlessApply` through Gradle.
 
 ## Documentation
 
-We require Javadocs and comments for your classes and methods, except for getters/settings, boilerplate, or other simple methods. Also, try to include implementation details and document legal and illegal values for parameters and return values (nullability annotations, for instance). For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
+We require Javadocs and comments for your classes and methods, except for getters/setters, boilerplate, and other simple methods. Also, try to include implementation details and document legal and illegal values for parameters and return values (such as nullability annotations). For examples of well-documented classes, see [TooltipAdder](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/item/tooltip/TooltipAdder.java#L15), [DungeonManager](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/skyblock/dungeon/secrets/DungeonManager.java), [ItemUtils](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/ItemUtils.java), and [RenderHelper](https://github.com/SkyblockerMod/Skyblocker/blob/c87ad261a1c6ce976573b660a65e71ab03bdc106/src/main/java/de/hysky/skyblocker/utils/render/RenderHelper.java).
 
 ### Annotations
 
@@ -39,5 +40,5 @@ Unit tests are also strongly encouraged. Note that you can create unit tests for
 
 ---
 
-Thank you for contributing to Skyblocker and hope you have fun!
+Thank you for contributing to Skyblocker, and hope you have fun!
 
